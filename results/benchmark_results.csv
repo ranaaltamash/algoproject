@@ -1,0 +1,5 @@
+algorithm,dataset,min_support,avg_time_sec,avg_peak_mem_mb,frequent_itemsets,candidates_generated,repeats,speedup_vs_apriori
+Apriori,sample,0.6,0.00022545000000118165,0.0055694580078125,6,7,2,1.0
+VerticalBitsetFIM,sample,0.6,8.765000000021672e-05,0.00435638427734375,6,0,2,2.572162007993431
+Apriori,sample,0.4,0.0001676000000001565,0.003326416015625,7,7,2,1.0
+VerticalBitsetFIM,sample,0.4,8.814999999984252e-05,0.00383758544921875,7,0,2,1.9013045944464655
