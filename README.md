@@ -3,7 +3,7 @@
 This project implements a full experimental pipeline for your semester project:
 - Baseline: **Apriori**
 - Comparator: **VerticalBitsetFIM** (ECLAT-style vertical tid-list method; a modern optimization direction)
-- Benchmarking on **Connect**, **Chess**, and **Accidents**
+- Benchmarking on **Connect**, **Chess**, and **Retail**
 - Metrics + plots required by your project brief
 - Colab-friendly execution path
 
@@ -63,7 +63,7 @@ Implemented:
 3. Experiments across multiple support thresholds.
 4. Required metrics: time, memory, frequent itemsets, candidates, speedup, scalability plots.
 5. Repeat runs and averaging (default = 3).
-6. Real benchmark datasets (Connect/Chess/Accidents) with downloader.
+6. Real benchmark datasets (Connect/Chess/Retail) with downloader.
 
 Still required for submission package (non-code):
 1. IEEE double-column report.

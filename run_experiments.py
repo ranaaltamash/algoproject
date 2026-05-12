@@ -13,7 +13,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--datasets",
         nargs="*",
-        default=["data/connect.dat", "data/chess.dat", "data/accidents.dat"],
+        default=["data/connect.dat", "data/chess.dat", "data/retail.dat"],
         help="Paths to transactional datasets.",
     )
     parser.add_argument(

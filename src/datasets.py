@@ -7,9 +7,9 @@ from .io_utils import ensure_dir
 
 
 FIMI_DATASETS = {
-    "connect": "http://fimi.uantwerpen.be/data/connect.dat",
-    "chess": "http://fimi.uantwerpen.be/data/chess.dat",
-    "accidents": "http://fimi.uantwerpen.be/data/accidents.dat",
+    "connect": "https://fimi.uantwerpen.be/data/connect.dat",
+    "chess": "https://fimi.uantwerpen.be/data/chess.dat",
+    "retail": "https://fimi.uantwerpen.be/data/retail.dat",
 }
 
 
